@@ -1,4 +1,4 @@
-# 👋 Hola, soy Roberto Escobar
+# Hola, soy Roberto
 
 Analista Programador / Ingeniero en Informática  
 Creative producer & songwriter | App developer | Cloud engineer
