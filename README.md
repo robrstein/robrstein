@@ -43,6 +43,11 @@ Creative producer & songwriter | App developer | Cloud engineer
   Servidor MCP (Model Context Protocol) para que asistentes de IA como Claude Code, Cursor o VS Code se integren con la API de PowerBee DTE en sandbox o prueben un core propio contra el Siimulator: documentación, ejemplos, validación y emisión de prueba, y explicación de errores y estados del SII.  
   **Tecnologías:** C# .NET, ASP.NET Core, MCP C# SDK (Streamable HTTP), Nginx, systemd  
   🌐 `https://mcp.powerbeetech.cl/` ([cómo conectarlo](https://developers.powerbeetech.cl/integracion-ia/))
+
+- [PowerBee VMM](https://github.com/robrstein/PowerBeeVM-Monitor)  
+  Monitor de escritorio para Windows que vigila tus máquinas virtuales Linux por SSH, en modo solo lectura y sin instalar nada en ellas, además del equipo donde corre. Mosaico tipo CCTV con CPU, memoria, disco, red, procesos y servicios de cada una, alertas por umbrales y notificaciones del sistema. Este repositorio distribuye la **edición comunitaria** gratuita (MIT): «Este equipo» + 1 VM, temas integrados, actualizador integrado y `winget`. Seguridad en ambas ediciones: huellas de servidor verificadas y credenciales en el almacén de Windows.  
+  **Tecnologías:** Rust, Tauri, Svelte, TypeScript, SSH (russh)  
+  📦 [Descargar](https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest)
  
 
 
@@ -58,6 +63,7 @@ Creative producer & songwriter | App developer | Cloud engineer
 - **llappControl** → **AntuDrive** - App de control de luces LED para autos (Python, Dart, C++, Swift, Kotlin).   
 - **Alerta** → SaaS de monitoreo de pasivos y cumplimiento regulatorio vehicular en Chile. Incluye extracción automatizada de datos, motor transaccional de alertas vía SMTP e integración con pasarelas de pago locales para el cobro de suscripciones recurrentes (Node.js, Playwright, Oracle DB, Tbk Sdk, MercadoPago Api)
 - **Core DTE** → Motor propio de emisión de documentos tributarios electrónicos (DTE) para Chile, expuesto como API REST con backoffice web y sitio público de consulta (C# .NET, PL/SQL, Oracle, React, TypeScript, Nginx, CI/CD). Para desarrolladores externos suma un simulador público del SII ([Siimulator](https://github.com/robrstein/siimulator)) en una instancia aislada y con límite de CPU, un portal al estilo «developers» ([dte-developers](https://github.com/robrstein/dte-developers)) con sandbox público, claves y kits de prueba por caso, guía generada desde una fuente única en Markdown y `llms.txt`, y un servidor MCP ([dte-mcp](https://github.com/robrstein/dte-mcp)) que deja a asistentes de IA validar y emitir en sandbox o probar un core propio contra el simulador, restringido al ambiente de pruebas y sin firmar nunca por el usuario.
+- **PowerBee VMM (edición completa)** → Código fuente del monitor y administrador de tareas multi-VM por SSH, del que sale la edición comunitaria pública (PowerBee VMM). Vista general tipo sala de cámaras y vista de detalle con Resumen, CPU, Memoria, Discos, Red, Procesos, Servicios y Sistema; temas con contraste WCAG AA, motor de alertas con histéresis y una sola conexión SSH de solo lectura por VM. Las dos ediciones se deciden al compilar (`community` / `full`); la completa suma VMs sin tope, skins de usuario, acciones sobre la VM, rotación, páginas, vistas guardadas, muro y ventana independiente. (Rust, Tauri, Svelte, TypeScript, russh, keyring, uPlot).
 ---
 
 
