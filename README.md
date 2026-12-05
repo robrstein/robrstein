@@ -64,7 +64,14 @@ Creative producer & songwriter | App developer | Cloud engineer
 
 ## 🔒 Proyectos Privados
 
-- **IonikSuite** → Suite de gestión (Python, TypeScript, HTML, CSS, JavaScript, PLSQL, Docker). Imágenes y videos en **Cloudflare R2** (API S3) servidos por CDN propio, con subida directa de videos por URLs prefirmadas.  
+- **IonikSuite** → Plataforma de la marca Ionik: tienda online (ionik.cl) y backoffice (gestion.ionik.cl), multitenant, con permisos por pantalla y por botón (Python, TypeScript, HTML, CSS, JavaScript, PLSQL, Docker). Módulos del backoffice:  
+  - **Importaciones:** costeo de importación (FOB, CIF, seguros, agentes de aduana, honorarios y demás gastos) y asignación del costo a cada producto.  
+  - **Productos:** catálogo y proveedores.  
+  - **Inventario:** stock, almacenes, kardex y recepción de importaciones, conectada con el módulo de importaciones.  
+  - **Comercial:** ventas, compras, clientes, canales de venta, SII y devoluciones.  
+  - **Ecommerce:** administra lo que se publica en la tienda: productos, secciones, reseñas, formas de pago y de envío, carritos, cupones, temporadas, avisos y analítica web propia.  
+  - **Configuración y administración:** empresas, usuarios, roles y permisos.  
+  - **Medios:** imágenes y videos en **Cloudflare R2** (API S3) servidos por CDN propio, con subida directa de videos por URLs prefirmadas.  
 -- **importadora** → Sistema de costos y cálculo de importación (Python, TypeScript, HTML, CSS, JS).  
 - **inversiones** → Plataforma de visualización de portafolios (Python, Dart, HTML, CSS, JS, Kotlin, Swift).   
 -- **python-proyInv** → Proyecto de análisis de inversión (Python).  
@@ -79,26 +86,47 @@ Creative producer & songwriter | App developer | Cloud engineer
 ## ☁️ Cloud & Infraestructura
 
 - **Oracle Cloud**  
-  - Administración de **Autonomous Database** y **Virtual Machines** en Ubuntu.  
-  - Configuración de PL/SQL, seguridad y esquemas estructurados.  
-  - CI/CD y despliegues backend en Python.
+  - Administración de **Autonomous Database** y **Virtual Machines** Ubuntu (x86 y ARM).  
+  - Configuración de PL/SQL, seguridad y esquemas estructurados; acceso a datos solo por packages.  
+  - Redes y firewall con el mínimo de puertos expuestos y acceso remoto endurecido.  
   - Orquestación de tareas programadas (Cron Jobs) distribuidas para procesamiento por lotes.  
 
 - **Cloudflare**  
-  - Gestión de DNS, seguridad y optimización de tráfico.  
-  - Integración con dominios y servicios en producción.  
+  - Gestión de DNS, proxy, seguridad y optimización de tráfico, con SSL/TLS de extremo a extremo y HTTPS obligatorio.  
+  - Certificados de origen de Cloudflare o Let's Encrypt (Certbot), según el proyecto.  
   - **R2 (almacenamiento de objetos, API S3):** bucket privado expuesto solo por un dominio propio (`cdn.ionik.cl`) con caché y reglas WAF; archivos inmutables con hash; capa de almacenamiento intercambiable `local`/`r2` (boto3); subida directa de videos con URLs prefirmadas (PUT), validación por contenido y limpieza por ciclo de vida; migración sin reescribir datos y con rollback por parámetro. También en el respaldo automático de PowerBee Backup.  
 
-- **ionik.cl**  
-  - **Ecommerce multitenant**.  
-  - Infraestructura: Nic + VM Ubuntu + BD Oracle + Cloudflare.  
-  - Subdominio: para administración de importaciones.  
+- **CI/CD y operación**  
+  - **GitHub Actions** con CI por proyecto y despliegue (CD) manual a la VM: credenciales de despliegue de mínimo privilegio, publicación del build, reinicio del servicio y verificación de salud.  
+  - Rollback por SHA y respaldo del build anterior antes de cada publicación.  
+  - **Nginx** como reverse proxy con limitación de tráfico y cabeceras de seguridad; procesos gestionados por el sistema.  
 
-- **pillanTrack**  
-  - Proyecto en desarrollo con backend en Python.  
-  - Infraestructura: VM Ubuntu + DuckDNS.  
-  - Versión móvil en desarrollo (APK).  
-  - Tecnologías (Python, FastAPI, Oracle, Flutter).  
+- **ionik.cl**  
+  - Tienda pública, backoffice  y API en subdominios propios; plataforma multitenant.  
+  - Infraestructura: Nic + VM Ubuntu + BD Oracle + Cloudflare.  
+  - Backend FastAPI como servicio `systemd` con conexiones a la base separadas por función; frontends React compilados en CI y publicados como estáticos.  
+  - Ambientes de integración y producción sobre la misma base, con datos separados por ambiente.  
+  - Imágenes y videos en Cloudflare R2 servidos por `cdn.ionik.cl`.  
+
+- **pillanTrack.cl**  
+  - Plataforma de gestión de portafolios en producción en [pillantrack.cl](https://pillantrack.cl): web mobile-first instalable (PWA) y API en Python.  
+  - Infraestructura: VM Ubuntu en OCI + Nginx + Oracle Autonomous DB + Cloudflare (DNS y proxy; migrado desde DuckDNS) + Let's Encrypt.  
+  - Despliegue por GitHub Actions (backend y frontend, en ese orden).  
+  - Tecnologías (Python, FastAPI, Oracle, React, Vite). La app móvil Flutter quedó congelada a favor de la PWA.  
+
+- **alertapapu.cl**  
+  - SaaS de monitoreo de pasivos vehiculares en Chile, en producción en [alertapapu.cl](https://alertapapu.cl).  
+  - Infraestructura: VM Ubuntu en OCI + Oracle Autonomous DB + Nginx + Cloudflare + Let's Encrypt.  
+  - API Node.js con reinicio automático, extracción de datos automatizada y SPA servida por Nginx.  
+  - Despliegue por workflows manuales (completo, solo backend, solo frontend) con rollback.  
+  - Tecnologías (Node.js, TypeScript, Oracle, Nginx).  
+
+- **Core DTE (PowerBee DTE)**  
+  - Motor de emisión de documentos tributarios electrónicos para Chile, con su ecosistema publicado en subdominios de `powerbeetech.cl`: API, backoffice, consulta pública de boletas, Siimulator, portal de desarrolladores y servidor MCP.  
+  - Infraestructura: VM Ubuntu en OCI + Oracle Autonomous DB + Nginx; DNS en Cloudflare y buzón de intercambio con Cloudflare Email Routing (SPF/DKIM para el correo saliente); servicios .NET (API, worker, simulador del SII y MCP) como unidades `systemd`.  
+  - CI con compilación, formato y pruebas; CD manual con empaquetado sin secretos, acceso de despliegue restringido, verificación de salud y vuelta automática a la versión anterior si falla.  
+  - Secretos y credenciales fuera del repositorio.  
+  - Tecnologías (C# .NET 10, PL/SQL, Oracle, Nginx, systemd, GitHub Actions).  
 
 ---
 
