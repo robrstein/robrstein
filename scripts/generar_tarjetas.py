@@ -53,7 +53,7 @@ def esc(s): return html.escape(s, quote=True)
 
 def card(p):
     a, b = p["acc"]
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(p["name"])}">',
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(p["name"] + ": " + p["desc"])}">',
          '<style>text{font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}'
          '.t{font-size:19px;font-weight:700;fill:#e6edf3}.b{font-size:10.5px;font-weight:700;fill:#0d1117;letter-spacing:.4px}'
          '.d{font-size:13px;fill:#9da7b3}.c{font-size:11.5px;font-weight:600;fill:#c9d1d9}</style>',
@@ -77,7 +77,8 @@ def card(p):
     return '\n'.join(s)
 
 def cell(p):
-    img = f'<img src="docs/cards/{p["id"]}.svg" alt="{esc(p["name"])}" width="100%">'
+    alt = f'{p["name"]}: {p["desc"]}' + (f' Tecnologías: {", ".join(p["tech"])}.' if p["tech"] else '')
+    img = f'<img src="docs/cards/{p["id"]}.svg" alt="{esc(alt)}" width="100%">'
     first = p["links"][0][1]
     row = ' · '.join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in p["links"])
     return f'<td width="50%" valign="top">\n<a href="{esc(first)}">{img}</a><br>\n{row}\n</td>'

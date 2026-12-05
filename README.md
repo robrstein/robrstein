@@ -10,51 +10,51 @@ Creative producer & songwriter | App developer | Cloud engineer
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/antudrive-lite"><img src="docs/cards/antudrive-lite.svg" alt="antudrive-lite" width="100%"></a><br>
+<a href="https://github.com/robrstein/antudrive-lite"><img src="docs/cards/antudrive-lite.svg" alt="antudrive-lite: App de conducción inteligente. Tecnologías: Dart, Kotlin, Swift, C++." width="100%"></a><br>
 <a href="https://github.com/robrstein/antudrive-lite">🔗 Repositorio</a> · <a href="https://play.google.com/store/apps/details?id=com.antutech.antudrive_lite&amp;hl=es_CL">▶️ Google Play</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/pillanTrack"><img src="docs/cards/pillanTrack.svg" alt="pillanTrack" width="100%"></a><br>
+<a href="https://github.com/robrstein/pillanTrack"><img src="docs/cards/pillanTrack.svg" alt="pillanTrack: App financiera que permite a los usuarios consultar sus portafolios y fondos de inversión de manera segura. Tecnologías: Python, FastAPI, Oracle, Flutter." width="100%"></a><br>
 <a href="https://github.com/robrstein/pillanTrack">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/wenuRoute"><img src="docs/cards/wenuRoute.svg" alt="wenuRoute" width="100%"></a><br>
+<a href="https://github.com/robrstein/wenuRoute"><img src="docs/cards/wenuRoute.svg" alt="wenuRoute: Herramienta multiplataforma de análisis de código que actúa como guía visual para desarrolladores: muestra las rutas de ejecución de un proyecto como un grafo interactivo navegable." width="100%"></a><br>
 <a href="https://github.com/robrstein/wenuRoute">🔗 Repositorio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/database-dbml-studio"><img src="docs/cards/dbmlStudio.svg" alt="dbmlStudio" width="100%"></a><br>
+<a href="https://github.com/robrstein/database-dbml-studio"><img src="docs/cards/dbmlStudio.svg" alt="dbmlStudio: Editor y visualizador de diagramas de bases de datos en un único archivo HTML. Escribes en texto plano a la izquierda y el diagrama se renderiza en tiempo real a la derecha, con layouts automáticos, exportación y soporte táctil. Tecnologías: DBML, UML, DFD, HTML." width="100%"></a><br>
 <a href="https://github.com/robrstein/database-dbml-studio">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/mmd-gantt-sutdio"><img src="docs/cards/mmdGanttStudio.svg" alt="mmdGanttStudio" width="100%"></a><br>
+<a href="https://github.com/robrstein/mmd-gantt-sutdio"><img src="docs/cards/mmdGanttStudio.svg" alt="mmdGanttStudio: Visor y editor de diagramas de Gantt en sintaxis Mermaid, con un gantt general y múltiples subproyectos de detalle. Todo en el navegador, sin backend ni build step. Tecnologías: Mermaid, HTML." width="100%"></a><br>
 <a href="https://github.com/robrstein/mmd-gantt-sutdio">🔗 Repositorio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/PowerBee-Backup"><img src="docs/cards/powerbee-backup.svg" alt="PowerBee Backup" width="100%"></a><br>
+<a href="https://github.com/robrstein/PowerBee-Backup"><img src="docs/cards/powerbee-backup.svg" alt="PowerBee Backup: Respaldo lógico de esquemas Oracle Autonomous Database a scripts SQL restaurables, con visor web sin servidor, consola SQL y copia automática en Cloudflare R2 coordinada entre varias VM. Tecnologías: Python, Oracle, PL/SQL, R2." width="100%"></a><br>
 <a href="https://github.com/robrstein/PowerBee-Backup">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/siimulator"><img src="docs/cards/siimulator.svg" alt="Siimulator" width="100%"></a><br>
+<a href="https://github.com/robrstein/siimulator"><img src="docs/cards/siimulator.svg" alt="Siimulator: El SII de Chile simulado para probar software propio de facturación electrónica antes de tener certificado o folios reales: mismas rutas, formatos y estados, con RUT y kits de prueba. Tecnologías: C# .NET, ASP.NET Core, XMLDSig, SOAP." width="100%"></a><br>
 <a href="https://github.com/robrstein/siimulator">🔗 Repositorio</a> · <a href="https://siimulator.powerbeetech.cl">🌐 Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/dte-developers"><img src="docs/cards/dte-developers.svg" alt="dte-developers" width="100%"></a><br>
+<a href="https://github.com/robrstein/dte-developers"><img src="docs/cards/dte-developers.svg" alt="dte-developers: Sitio para desarrolladores de la API de PowerBee DTE: guía de integración con ejemplos en Node.js, Python y C#, referencia OpenAPI, casos de prueba con claves de sandbox y llms.txt para asistentes de IA. Tecnologías: TypeScript, Vite, OpenAPI, Playwright." width="100%"></a><br>
 <a href="https://github.com/robrstein/dte-developers">🔗 Repositorio</a> · <a href="https://developers.powerbeetech.cl">🌐 Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/dte-mcp"><img src="docs/cards/dte-mcp.svg" alt="dte-mcp" width="100%"></a><br>
+<a href="https://github.com/robrstein/dte-mcp"><img src="docs/cards/dte-mcp.svg" alt="dte-mcp: Servidor MCP para que asistentes de IA como Claude Code, Cursor o VS Code se integren con la API de PowerBee DTE en sandbox o prueben un core propio contra el Siimulator. Tecnologías: C# .NET, ASP.NET Core, MCP SDK, Nginx." width="100%"></a><br>
 <a href="https://github.com/robrstein/dte-mcp">🔗 Repositorio</a> · <a href="https://mcp.powerbeetech.cl/">🌐 Servidor MCP</a> · <a href="https://developers.powerbeetech.cl/integracion-ia/">📖 Cómo conectarlo</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/cards/powerbee-vmm.svg" alt="PowerBee VMM" width="100%"></a><br>
+<a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/cards/powerbee-vmm.svg" alt="PowerBee VMM: Monitor de escritorio para Windows que vigila tus VMs Linux por SSH en solo lectura, sin instalar nada en ellas, y también el equipo local. Mosaico tipo CCTV, alertas por umbrales y notificaciones. Tecnologías: Rust, Tauri, Svelte, TypeScript." width="100%"></a><br>
 <a href="https://github.com/robrstein/PowerBeeVM-Monitor">🔗 Repositorio</a> · <a href="https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest">📦 Descargar</a>
 </td>
 </tr>
