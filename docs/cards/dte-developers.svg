@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="244" viewBox="0 0 440 244" role="img" aria-label="dte-developers">
+<style>text{font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}.t{font-size:19px;font-weight:700;fill:#e6edf3}.b{font-size:10.5px;font-weight:700;fill:#0d1117;letter-spacing:.4px}.d{font-size:13px;fill:#9da7b3}.c{font-size:11.5px;font-weight:600;fill:#c9d1d9}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
+<rect x=".5" y=".5" width="439" height="243" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="16" y="1" width="408" height="3" rx="1.5" fill="url(#g)"/>
+<rect x="20" y="22" width="109" height="20" rx="10" fill="url(#g)"/><text class="b" x="29" y="36">DOCUMENTACIÓN</text>
+<text class="t" x="20" y="72">dte-developers</text>
+<text class="d" x="20" y="96">Sitio para desarrolladores de la API de PowerBee DTE:</text>
+<text class="d" x="20" y="115">guía de integración con ejemplos en Node.js, Python y</text>
+<text class="d" x="20" y="134">C#, referencia OpenAPI, casos de prueba con claves de</text>
+<text class="d" x="20" y="153">sandbox y llms.txt para asistentes de IA.</text>
+<rect x="20" y="202" width="84" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="29" y="217">TypeScript</text>
+<rect x="110.0" y="202" width="44" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="119.0" y="217">Vite</text>
+<rect x="160.4" y="202" width="64" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="169.4" y="217">OpenAPI</text>
+<rect x="230.6" y="202" width="84" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="239.6" y="217">Playwright</text>
+</svg>

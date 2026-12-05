@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="244" viewBox="0 0 440 244" role="img" aria-label="Siimulator">
+<style>text{font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}.t{font-size:19px;font-weight:700;fill:#e6edf3}.b{font-size:10.5px;font-weight:700;fill:#0d1117;letter-spacing:.4px}.d{font-size:13px;fill:#9da7b3}.c{font-size:11.5px;font-weight:600;fill:#c9d1d9}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
+<rect x=".5" y=".5" width="439" height="243" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="16" y="1" width="408" height="3" rx="1.5" fill="url(#g)"/>
+<rect x="20" y="22" width="95" height="20" rx="10" fill="url(#g)"/><text class="b" x="29" y="36">SANDBOX SII</text>
+<text class="t" x="20" y="72">Siimulator</text>
+<text class="d" x="20" y="96">El SII de Chile simulado para probar software propio</text>
+<text class="d" x="20" y="115">de facturación electrónica antes de tener certificado</text>
+<text class="d" x="20" y="134">o folios reales: mismas rutas, formatos y estados, con</text>
+<text class="d" x="20" y="153">RUT y kits de prueba.</text>
+<rect x="20" y="202" width="64" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="29" y="217">C# .NET</text>
+<rect x="90.19999999999999" y="202" width="97" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="99.19999999999999" y="217">ASP.NET Core</text>
+<rect x="193.39999999999998" y="202" width="64" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="202.39999999999998" y="217">XMLDSig</text>
+<rect x="263.59999999999997" y="202" width="44" height="22" rx="11" fill="#161b22" stroke="#30363d"/><text class="c" x="272.59999999999997" y="217">SOAP</text>
+</svg>

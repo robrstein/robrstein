@@ -5,105 +5,57 @@ Creative producer & songwriter | App developer | Cloud engineer
 
 ---
 
-## 🧪 Prueba de tarjetas (opción 2: SVG propio)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/card-powerbee-vmm.svg" alt="PowerBee VMM"></a><br>
-🔗 <a href="https://github.com/robrstein/PowerBeeVM-Monitor">Repositorio</a> · 📦 <a href="https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest">Descargar</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/robrstein/siimulator"><img src="docs/card-siimulator.svg" alt="Siimulator"></a><br>
-🔗 <a href="https://github.com/robrstein/siimulator">Repositorio</a> · 🌐 <a href="https://siimulator.powerbeetech.cl">Sitio</a>
-</td>
-</tr>
-</table>
-
----
-
 ## 🚀 Proyectos 
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/antudrive-lite">antudrive-lite</a></h3>
-<p>App de conducción inteligente.</p>
-<p><b>Lenguajes:</b> Dart, Kotlin, Swift, Objective-C, CMake, C++, C, HTML</p>
-<p><a href="https://play.google.com/store/apps/details?id=com.antutech.antudrive_lite&amp;hl=es_CL"><img src="https://img.shields.io/badge/Google%20Play-AntuDrive%20Lite-green" alt="Disponible en Google Play"></a></p>
-
+<a href="https://github.com/robrstein/antudrive-lite"><img src="docs/cards/antudrive-lite.svg" alt="antudrive-lite" width="100%"></a><br>
+<a href="https://github.com/robrstein/antudrive-lite">🔗 Repositorio</a> · <a href="https://play.google.com/store/apps/details?id=com.antutech.antudrive_lite&amp;hl=es_CL">▶️ Google Play</a>
 </td>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/pillanTrack">pillanTrack</a></h3>
-<p>PillanTrack es una app financiera que permite a los usuarios consultar sus portafolios y fondos de inversión de manera segura.</p>
-
+<a href="https://github.com/robrstein/pillanTrack"><img src="docs/cards/pillanTrack.svg" alt="pillanTrack" width="100%"></a><br>
+<a href="https://github.com/robrstein/pillanTrack">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/wenuRoute">wenuRoute</a></h3>
-<p>WenuRoute es una herramienta multiplataforma de análisis de código que actúa como guía visual para desarrolladores, mostrando las rutas de ejecución de un proyecto como un grafo interactivo navegable.</p>
-
+<a href="https://github.com/robrstein/wenuRoute"><img src="docs/cards/wenuRoute.svg" alt="wenuRoute" width="100%"></a><br>
+<a href="https://github.com/robrstein/wenuRoute">🔗 Repositorio</a>
 </td>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/database-dbml-studio">dbmlStudio</a></h3>
-<p>Editor y visualizador de diagramas de bases de datos en un único archivo HTML autocontenido. Escribe en texto plano (DBML, UML o DFD) a la izquierda y ve el diagrama renderizarse en tiempo real a la derecha — con selección múltiple, layouts automáticos, exportación, múltiples proyectos guardados y soporte táctil completo.</p>
-
+<a href="https://github.com/robrstein/database-dbml-studio"><img src="docs/cards/dbmlStudio.svg" alt="dbmlStudio" width="100%"></a><br>
+<a href="https://github.com/robrstein/database-dbml-studio">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/mmd-gantt-sutdio">mmdGanttStudio</a></h3>
-<p>Visor y editor de diagramas de Gantt escritos en sintaxis <a href="https://mermaid.js.org/syntax/gantt.html">Mermaid</a>, pensado para gestionar proyectos con <b>un gantt general y múltiples subproyectos de detalle</b>, todo en el navegador sin backend ni build step.</p>
-
+<a href="https://github.com/robrstein/mmd-gantt-sutdio"><img src="docs/cards/mmdGanttStudio.svg" alt="mmdGanttStudio" width="100%"></a><br>
+<a href="https://github.com/robrstein/mmd-gantt-sutdio">🔗 Repositorio</a>
 </td>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/PowerBee-Backup">PowerBee Backup</a></h3>
-<p>Respaldo lógico de esquemas Oracle Autonomous Database a scripts SQL restaurables (estructura, código y datos), ordenados por dependencias y FK, con lectura consistente en modo solo lectura. Incluye un visor web sin servidor para explorar el respaldo y una consola SQL, además de copia automática en Cloudflare R2 coordinada entre varias VM.</p>
-<p><b>Tecnologías:</b> Python, Oracle, PL/SQL, JavaScript, sql.js, Cloudflare R2, systemd</p>
-
+<a href="https://github.com/robrstein/PowerBee-Backup"><img src="docs/cards/powerbee-backup.svg" alt="PowerBee Backup" width="100%"></a><br>
+<a href="https://github.com/robrstein/PowerBee-Backup">🔗 Repositorio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/siimulator">Siimulator</a></h3>
-<p>El SII de Chile simulado para probar software propio de facturación electrónica antes de tener certificado digital o folios reales: mismas rutas, formatos y estados que el SII (semilla y token, envío SOAP/upload y API REST de boletas, validación de esquema, firma y timbre), con RUT de prueba de comportamiento conocido y kits con certificado y CAF.</p>
-<p><b>Tecnologías:</b> C# .NET, ASP.NET Core, XMLDSig, SOAP, REST, Nginx, systemd</p>
-<p>🌐 <a href="https://siimulator.powerbeetech.cl">siimulator.powerbeetech.cl</a></p>
-
+<a href="https://github.com/robrstein/siimulator"><img src="docs/cards/siimulator.svg" alt="Siimulator" width="100%"></a><br>
+<a href="https://github.com/robrstein/siimulator">🔗 Repositorio</a> · <a href="https://siimulator.powerbeetech.cl">🌐 Sitio</a>
 </td>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/dte-developers">dte-developers</a></h3>
-<p>Sitio para desarrolladores de la API de PowerBee DTE: guía de integración con ejemplos en Node.js, Python y C#, referencia generada del contrato OpenAPI, casos de prueba con claves públicas de sandbox, protocolo del SII y <code>llms.txt</code> para asistentes de IA.</p>
-<p><b>Tecnologías:</b> TypeScript, Vite, OpenAPI, Playwright, axe</p>
-<p>🌐 <a href="https://developers.powerbeetech.cl">developers.powerbeetech.cl</a></p>
-
+<a href="https://github.com/robrstein/dte-developers"><img src="docs/cards/dte-developers.svg" alt="dte-developers" width="100%"></a><br>
+<a href="https://github.com/robrstein/dte-developers">🔗 Repositorio</a> · <a href="https://developers.powerbeetech.cl">🌐 Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/dte-mcp">dte-mcp</a></h3>
-<p>Servidor MCP (Model Context Protocol) para que asistentes de IA como Claude Code, Cursor o VS Code se integren con la API de PowerBee DTE en sandbox o prueben un core propio contra el Siimulator: documentación, ejemplos, validación y emisión de prueba, y explicación de errores y estados del SII.</p>
-<p><b>Tecnologías:</b> C# .NET, ASP.NET Core, MCP C# SDK (Streamable HTTP), Nginx, systemd</p>
-<p>🌐 <code>https://mcp.powerbeetech.cl/</code> (<a href="https://developers.powerbeetech.cl/integracion-ia/">cómo conectarlo</a>)</p>
-
+<a href="https://github.com/robrstein/dte-mcp"><img src="docs/cards/dte-mcp.svg" alt="dte-mcp" width="100%"></a><br>
+<a href="https://github.com/robrstein/dte-mcp">🔗 Repositorio</a> · <a href="https://mcp.powerbeetech.cl/">🌐 Servidor MCP</a> · <a href="https://developers.powerbeetech.cl/integracion-ia/">📖 Cómo conectarlo</a>
 </td>
 <td width="50%" valign="top">
-
-<h3><a href="https://github.com/robrstein/PowerBeeVM-Monitor">PowerBee VMM</a></h3>
-<p>Monitor de escritorio para Windows que vigila tus máquinas virtuales Linux por SSH, en modo solo lectura y sin instalar nada en ellas, además del equipo donde corre. Mosaico tipo CCTV con CPU, memoria, disco, red, procesos y servicios de cada una, alertas por umbrales y notificaciones del sistema. Este repositorio distribuye la <b>edición comunitaria</b> gratuita (MIT): «Este equipo» + 1 VM, temas integrados, actualizador integrado y <code>winget</code>. Seguridad en ambas ediciones: huellas de servidor verificadas y credenciales en el almacén de Windows.</p>
-<p><b>Tecnologías:</b> Rust, Tauri, Svelte, TypeScript, SSH (russh)</p>
-<p>📦 <a href="https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest">Descargar</a></p>
-
+<a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/cards/powerbee-vmm.svg" alt="PowerBee VMM" width="100%"></a><br>
+<a href="https://github.com/robrstein/PowerBeeVM-Monitor">🔗 Repositorio</a> · <a href="https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest">📦 Descargar</a>
 </td>
 </tr>
 </table>
