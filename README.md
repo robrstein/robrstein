@@ -7,10 +7,18 @@ Creative producer & songwriter | App developer | Cloud engineer
 
 ## 🧪 Prueba de tarjetas (opción 2: SVG propio)
 
-<p>
-  <a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/card-powerbee-vmm.svg" alt="PowerBee VMM" width="49%"></a>
-  <img src="docs/card-core-dte.svg" alt="Core DTE" width="49%">
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/robrstein/PowerBeeVM-Monitor"><img src="docs/card-powerbee-vmm.svg" alt="PowerBee VMM"></a><br>
+🔗 <a href="https://github.com/robrstein/PowerBeeVM-Monitor">Repositorio</a> · 📦 <a href="https://github.com/robrstein/PowerBeeVM-Monitor/releases/latest">Descargar</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/robrstein/siimulator"><img src="docs/card-siimulator.svg" alt="Siimulator"></a><br>
+🔗 <a href="https://github.com/robrstein/siimulator">Repositorio</a> · 🌐 <a href="https://siimulator.powerbeetech.cl">Sitio</a>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -104,83 +112,15 @@ Creative producer & songwriter | App developer | Cloud engineer
 
 ## 🔒 Proyectos Privados
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>IonikSuite</h3>
-<p>Suite de gestión. Imágenes y videos en <b>Cloudflare R2</b> (API S3) servidos por CDN propio, con subida directa de videos por URLs prefirmadas.</p>
-<p><b>Tecnologías:</b> Python, TypeScript, HTML, CSS, JavaScript, PLSQL, Docker</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>importadora</h3>
-<p>Sistema de costos y cálculo de importación.</p>
-<p><b>Tecnologías:</b> Python, TypeScript, HTML, CSS, JS</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>inversiones</h3>
-<p>Plataforma de visualización de portafolios.</p>
-<p><b>Tecnologías:</b> Python, Dart, HTML, CSS, JS, Kotlin, Swift</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>python-proyInv</h3>
-<p>Proyecto de análisis de inversión.</p>
-<p><b>Tecnologías:</b> Python</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>ffmm-tracker-android</h3>
-<p>Tracker Android para fondos mutuos.</p>
-<p><b>Tecnologías:</b> TypeScript, Kotlin, JS</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>llappControl · AntuDrive</h3>
-<p>App de control de luces LED para autos.</p>
-<p><b>Tecnologías:</b> Python, Dart, C++, Swift, Kotlin</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>Alerta</h3>
-<p>SaaS de monitoreo de pasivos y cumplimiento regulatorio vehicular en Chile. Incluye extracción automatizada de datos, motor transaccional de alertas vía SMTP e integración con pasarelas de pago locales para el cobro de suscripciones recurrentes.</p>
-<p><b>Tecnologías:</b> Node.js, Playwright, Oracle DB, Tbk Sdk, MercadoPago Api</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Core DTE</h3>
-<p>Motor propio de emisión de documentos tributarios electrónicos (DTE) para Chile, expuesto como API REST con backoffice web y sitio público de consulta. Para desarrolladores externos suma un simulador público del SII (<a href="https://github.com/robrstein/siimulator">Siimulator</a>) en una instancia aislada y con límite de CPU, un portal al estilo «developers» (<a href="https://github.com/robrstein/dte-developers">dte-developers</a>) con sandbox público, claves y kits de prueba por caso, guía generada desde una fuente única en Markdown y <code>llms.txt</code>, y un servidor MCP (<a href="https://github.com/robrstein/dte-mcp">dte-mcp</a>) que deja a asistentes de IA validar y emitir en sandbox o probar un core propio contra el simulador, restringido al ambiente de pruebas y sin firmar nunca por el usuario.</p>
-<p><b>Tecnologías:</b> C# .NET, PL/SQL, Oracle, React, TypeScript, Nginx, CI/CD</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>PowerBee VMM (edición completa)</h3>
-<p>Código fuente del monitor y administrador de tareas multi-VM por SSH, del que sale la edición comunitaria pública (PowerBee VMM). Vista general tipo sala de cámaras y vista de detalle con Resumen, CPU, Memoria, Discos, Red, Procesos, Servicios y Sistema; temas con contraste WCAG AA, motor de alertas con histéresis y una sola conexión SSH de solo lectura por VM. Las dos ediciones se deciden al compilar (<code>community</code> / <code>full</code>); la completa suma VMs sin tope, skins de usuario, acciones sobre la VM, rotación, páginas, vistas guardadas, muro y ventana independiente.</p>
-<p><b>Tecnologías:</b> Rust, Tauri, Svelte, TypeScript, russh, keyring, uPlot</p>
-
-</td>
-<td width="50%"></td>
-</tr>
-</table>
-
+- **IonikSuite** → Suite de gestión (Python, TypeScript, HTML, CSS, JavaScript, PLSQL, Docker). Imágenes y videos en **Cloudflare R2** (API S3) servidos por CDN propio, con subida directa de videos por URLs prefirmadas.  
+-- **importadora** → Sistema de costos y cálculo de importación (Python, TypeScript, HTML, CSS, JS).  
+- **inversiones** → Plataforma de visualización de portafolios (Python, Dart, HTML, CSS, JS, Kotlin, Swift).   
+-- **python-proyInv** → Proyecto de análisis de inversión (Python).  
+-- **ffmm-tracker-android** → Tracker Android para fondos mutuos (TypeScript, Kotlin, JS).
+- **llappControl** → **AntuDrive** - App de control de luces LED para autos (Python, Dart, C++, Swift, Kotlin).   
+- **Alerta** → SaaS de monitoreo de pasivos y cumplimiento regulatorio vehicular en Chile. Incluye extracción automatizada de datos, motor transaccional de alertas vía SMTP e integración con pasarelas de pago locales para el cobro de suscripciones recurrentes (Node.js, Playwright, Oracle DB, Tbk Sdk, MercadoPago Api)
+- **Core DTE** → Motor propio de emisión de documentos tributarios electrónicos (DTE) para Chile, expuesto como API REST con backoffice web y sitio público de consulta (C# .NET, PL/SQL, Oracle, React, TypeScript, Nginx, CI/CD). Para desarrolladores externos suma un simulador público del SII ([Siimulator](https://github.com/robrstein/siimulator)) en una instancia aislada y con límite de CPU, un portal al estilo «developers» ([dte-developers](https://github.com/robrstein/dte-developers)) con sandbox público, claves y kits de prueba por caso, guía generada desde una fuente única en Markdown y `llms.txt`, y un servidor MCP ([dte-mcp](https://github.com/robrstein/dte-mcp)) que deja a asistentes de IA validar y emitir en sandbox o probar un core propio contra el simulador, restringido al ambiente de pruebas y sin firmar nunca por el usuario.
+- **PowerBee VMM (edición completa)** → Código fuente del monitor y administrador de tareas multi-VM por SSH, del que sale la edición comunitaria pública (PowerBee VMM). Vista general tipo sala de cámaras y vista de detalle con Resumen, CPU, Memoria, Discos, Red, Procesos, Servicios y Sistema; temas con contraste WCAG AA, motor de alertas con histéresis y una sola conexión SSH de solo lectura por VM. Las dos ediciones se deciden al compilar (`community` / `full`); la completa suma VMs sin tope, skins de usuario, acciones sobre la VM, rotación, páginas, vistas guardadas, muro y ventana independiente. (Rust, Tauri, Svelte, TypeScript, russh, keyring, uPlot).
 ---
 
 
